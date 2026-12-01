@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Safe UI-facing string-arrays verified against ATAK 5.5.1.10 Java source.
+         geofence_triggers and geofence_tracked_types are intentionally omitted
+         because GeoFenceReceiver parses their selected items via Enum.valueOf(). -->
+    <string-array name="alt_display_label">
+        <item>椭球高（HAE）</item>
+        <item>平均海平面（MSL）</item>
+    </string-array>
+    <string-array name="north_refs_label">
+        <item>真北</item>
+        <item>磁北</item>
+        <item>坐标北</item>
+    </string-array>
+    <string-array name="rb_distance_label">
+        <item>斜距</item>
+        <item>贴地</item>
+    </string-array>
+    <string-array name="delete_stale_names">
+        <item>立即</item>
+        <item>1 分钟</item>
+        <item>5 分钟</item>
+        <item>20 分钟</item>
+        <item>1 小时</item>
+        <item>6 小时</item>
+        <item>1 天</item>
+    </string-array>
+    <string-array name="location_marker_enteries">
+        <item>默认</item>
+        <item>1 倍</item>
+        <item>2 倍</item>
+        <item>3 倍</item>
+        <item>4 倍</item>
+    </string-array>
+    <string-array name="polar_distance_units">
+        <item>米</item>
+        <item>千米</item>
+        <item>英尺</item>
+        <item>英里</item>
+        <item>海里</item>
+    </string-array>
+    <string-array name="polar_north_options">
+        <item>真北</item>
+        <item>磁北</item>
+        <item>坐标北</item>
+    </string-array>
+    <string-array name="polar_radial_units">
+        <item>度</item>
+        <item>密位</item>
+    </string-array>
+    <string-array name="polar_zoom_method">
+        <item>平移至点位</item>
+        <item>自动缩放</item>
+    </string-array>
+    <string-array name="polar_action">
+        <item>放置点位</item>
+        <item>创建测距测向线</item>
+        <item>两者都执行</item>
+    </string-array>
+    <string-array name="reporting_strategy_names">
+        <item>动态上报（移动时更频繁）</item>
+        <item>定时上报（按固定间隔）</item>
+    </string-array>
+    <string-array name="grid_type_names">
+        <item>MGRS</item>
+        <item>十进制度</item>
+        <item>度分秒</item>
+    </string-array>
+</resources>

@@ -1,0 +1,212 @@
+[
+  {
+    "file": "app_mgmt_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_remote_repo_config",
+    "en": "Remote Repository Configuration",
+    "zh": "远程仓库配置"
+  },
+  {
+    "file": "app_mgmt_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_local_repo_config",
+    "en": "Local Repository Configuration",
+    "zh": "本地仓库配置"
+  },
+  {
+    "file": "app_mgmt_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_reset_local_apk_dir",
+    "en": "Reset the Local APK Directory Choice",
+    "zh": "重置本地 APK 目录选择"
+  },
+  {
+    "file": "app_mgmt_preferences.xml",
+    "attr": "summary",
+    "key": "zhcn_ext_pref_reset_local_apk_dir_summary",
+    "en": "Resets the Local APK directory back to the default setting choice",
+    "zh": "将本地 APK 目录重置为默认设置"
+  },
+  {
+    "file": "bloodhound_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_bloodhound_routing",
+    "en": "Bloodhound routing preferences",
+    "zh": "追踪导引路线设置"
+  },
+  {
+    "file": "bread_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_crumb_line_3d",
+    "en": "Render bread crumb line to ground in 3-D",
+    "zh": "在三维视图中绘制轨迹点垂地连线"
+  },
+  {
+    "file": "bread_preferences.xml",
+    "attr": "summary",
+    "key": "zhcn_ext_pref_crumb_line_3d_summary",
+    "en": "When rendering the bread crumb trail in 3-D view, draw a line to the ground for each crumb.",
+    "zh": "在三维视图中渲染轨迹点时，为每个轨迹点绘制一条连接至地面的垂线。"
+  },
+  {
+    "file": "chat_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_vibrate_phone",
+    "en": "Vibrate phone",
+    "zh": "手机振动"
+  },
+  {
+    "file": "control_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_other_general_control",
+    "en": "Other General Control Preferences",
+    "zh": "其他常规控制设置"
+  },
+  {
+    "file": "device_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_device_prefs",
+    "en": "Device Preferences",
+    "zh": "设备设置"
+  },
+  {
+    "file": "display_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_adjust_toolbar",
+    "en": "Adjust Toolbar Preferences",
+    "zh": "工具栏调整设置"
+  },
+  {
+    "file": "elevation_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_data_usage",
+    "en": "Data Usage Preferences",
+    "zh": "高程数据使用设置"
+  },
+  {
+    "file": "elevation_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_elevation_data",
+    "en": "Elevation Data",
+    "zh": "高程数据"
+  },
+  {
+    "file": "file_overlay_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_file_overlays",
+    "en": "File Overlays",
+    "zh": "文件图层"
+  },
+  {
+    "file": "fires_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_coord_entry",
+    "en": "Coordinate Entry Preferences",
+    "zh": "坐标输入设置"
+  },
+  {
+    "file": "fires_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_goto_last_point",
+    "en": "GoTo Use Last Point",
+    "zh": "前往工具使用上次点位"
+  },
+  {
+    "file": "fires_preferences.xml",
+    "attr": "summary",
+    "key": "zhcn_ext_pref_goto_last_point_summary",
+    "en": "When starting up the GoTo tool, populate with last point entered during a session.",
+    "zh": "启动前往工具时，自动填入本次会话中上次输入的坐标点。"
+  },
+  {
+    "file": "fires_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_auto_broadcast",
+    "en": "Auto Broadcast Preferences",
+    "zh": "自动广播设置"
+  },
+  {
+    "file": "fires_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_allow_remote_delete_autosend",
+    "en": "Allow remote deletion of Auto Send items",
+    "zh": "允许远程删除自动发送的要素"
+  },
+  {
+    "file": "fires_preferences.xml",
+    "attr": "summary",
+    "key": "zhcn_ext_pref_allow_remote_delete_autosend_summary",
+    "en": "If a marker is deleted when autobroadcast is enabled, attempt to delete the marker by sending a remote deletion command.",
+    "zh": "启用自动广播时，若删除某个标记，将尝试发送远程删除指令以同步移除该标记。"
+  },
+  {
+    "file": "my_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_accounts",
+    "en": "Accounts",
+    "zh": "账号"
+  },
+  {
+    "file": "network_connections_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_server_connections",
+    "en": "Server Connections",
+    "zh": "服务器连接"
+  },
+  {
+    "file": "network_connections_preferences.xml",
+    "attr": "summary",
+    "key": "zhcn_ext_pref_mesh_aes256_summary",
+    "en": "Allows for management AES-256 encryption of mesh network traffic.",
+    "zh": "允许管理自组网（Mesh）通信流量的 AES-256 加密。"
+  },
+  {
+    "file": "network_connections_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_mesh_aes256",
+    "en": "Configure AES-256 Mesh Encryption",
+    "zh": "配置自组网 AES-256 加密"
+  },
+  {
+    "file": "night_vision_preferences.xml",
+    "attr": "summary",
+    "key": "zhcn_ext_pref_nv_enable_summary",
+    "en": "If enabled, a Night Vision Activation Method will be available within ATAK",
+    "zh": "启用后，可在 ATAK 内部使用夜视模式激活方式"
+  },
+  {
+    "file": "night_vision_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_nv_enable",
+    "en": "Enable Night Vision control inside ATAK",
+    "zh": "在 ATAK 内启用夜视模式控制"
+  },
+  {
+    "file": "night_vision_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_location_options",
+    "en": "Location Options",
+    "zh": "位置选项"
+  },
+  {
+    "file": "point_drop_behavior.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_center_designator",
+    "en": "Center designator",
+    "zh": "中心十字指示器"
+  },
+  {
+    "file": "point_drop_behavior.xml",
+    "attr": "summary",
+    "key": "zhcn_ext_pref_center_designator_summary",
+    "en": "Display the center designator and the center point drop button when using the point dropper.",
+    "zh": "使用标点工具时，显示屏幕中心指示器和中心标点按钮。"
+  },
+  {
+    "file": "route_preferences.xml",
+    "attr": "title",
+    "key": "zhcn_ext_pref_other",
+    "en": "Other",
+    "zh": "其他"
+  }
+]

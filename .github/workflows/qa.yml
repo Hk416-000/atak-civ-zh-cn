@@ -1,0 +1,57 @@
+name: Localization QA
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout localization pack
+        uses: actions/checkout@v4
+
+      - name: Sparse-checkout pinned upstream atak-civ 5.5.1.10 resources
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse --branch 5.5.1.10 \
+            https://github.com/TAK-Product-Center/atak-civ.git /tmp/atak-civ
+          git -C /tmp/atak-civ sparse-checkout set atak/ATAK/app/src/main/res/values atak/ATAK/app/src/main/res/xml
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Set up JDK 17 (for String.format verification)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Run full upstream-parity, XML escaping & JVM String.format audit (5.5.1.10)
+        run: python scripts/qa_audit.py --res-dir values-zh-rCN --atak-repo /tmp/atak-civ --run-jvm
+
+      - name: Run standalone XML escaping & JVM String.format audit (5.6.0.12)
+        run: python scripts/qa_audit.py --res-dir values-zh-rCN-5.6 --run-jvm
+
+      - name: Validate optional res/xml patch & roundtrip apply/revert
+        run: |
+          python optional-patches/res-xml-hardcoded/apply_xml_patch.py --self-test
+          python optional-patches/res-xml-hardcoded/apply_xml_patch.py /tmp/atak-civ
+          python optional-patches/res-xml-hardcoded/apply_xml_patch.py /tmp/atak-civ --revert
+
+      - name: Run real Android AAPT2 compile on both 5.5.1.10 and 5.6.0.12 resources
+        run: |
+          AAPT2=$(find "${ANDROID_HOME:-/usr/local/lib/android/sdk}/build-tools" -name aapt2 2>/dev/null | sort -V | tail -n 1)
+          if [ -z "$AAPT2" ]; then
+            echo "ERROR: aapt2 not found on runner" >&2
+            exit 1
+          fi
+          echo "Using AAPT2: $AAPT2"
+          mkdir -p /tmp/aapt2_res55 /tmp/aapt2_res56 /tmp/aapt2_out
+          cp -r values-zh-rCN /tmp/aapt2_res55/values-zh-rCN
+          cp -r values-zh-rCN-5.6 /tmp/aapt2_res56/values-zh-rCN
+          "$AAPT2" compile --dir /tmp/aapt2_res55 -o /tmp/aapt2_out/res55.zip
+          "$AAPT2" compile --dir /tmp/aapt2_res56 -o /tmp/aapt2_out/res56.zip
+          ls -lh /tmp/aapt2_out/
