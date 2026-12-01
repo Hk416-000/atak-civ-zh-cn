@@ -9,6 +9,19 @@
 
 ---
 
+## 实机中文界面与等高线效果预览
+
+### 1. CyclOSM 精细等高线户外图 + 内置高速地图源面板
+![ATAK 5.6.0.12 CyclOSM 精细等高线户外图与中文地图面板](docs/screenshots/01_cyclosm_contour.png)
+
+### 2. 高清卫星路网 + 全简体中文工具菜单
+![ATAK 5.6.0.12 高清卫星路网与简体中文工具九宫格](docs/screenshots/02_tools_grid.png)
+
+### 3. Bing 微软无偏移高清卫星与中文地名
+![ATAK 5.6.0.12 Bing 微软高清卫星与中文地名](docs/screenshots/03_satellite_china.png)
+
+---
+
 ## 直接下载成品 APK（普通用户看这里）
 
 请在右侧 **[Releases](../../releases)** 页面直接下载最新成品安装包（免编译、开箱即用）：
